@@ -1,0 +1,47 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          libname ST522 ".";
+NOTE: Library ST522 assigned path=..
+4
+5          data ST522.staff;
+6            length Job_Title $ 30;
+7            infile datalines dlm='|';
+8            input Employee_ID Job_Title $ Birth_Date : date9.;
+9            format Birth_Date date9.;
+10           datalines;
+17         ;
+18         run;
+
+NOTE: The data set ST522.STAFF has 6 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         /*Q3*/
+21
+22         %let date = 02FEB2013;
+23         %PUT &date;
+24
+25         proc sql;
+26         	title "Level I or II Purchasing Agents Who are older than ALL Purchasing Agent IIIs ";
+27         	select Employee_ID,
+28         		Job_Title LABEL="Employee Job Title ",
+29         		Birth_Date LABEL="Employee Birth Date",
+30         		floor(yrdif(Birth_Date, '02FEB2013'd)) as Age
+31         	from ST522.staff
+32         	where Job_Title in ('Purchasing Agent I', 'Purchasing Agent II')
+33         		and yrdif(Birth_Date, '02FEB2013'd) > all(
+34         			select yrdif(Birth_Date, '02FEB2013'd) as Age
+35         			from ST522.staff
+36         			where Job_Title = 'Purchasing Agent III'
+37         			);
+38         quit;
+02FEB2013
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+

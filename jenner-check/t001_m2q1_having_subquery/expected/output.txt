@@ -1,0 +1,7 @@
+                Customers Whose Average Retail Price Exceeds the Average Retail Price for All Customers                1
+                                                                                 15:09 Saturday, December 12, 2026
+
+Customer_ID  MeanPrice
+----------------------
+          1        150
+          3        400

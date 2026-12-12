@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-12T15:10:07.030019Z",
+  "_captured_run_id": "r_2bad625a4aec40178f8f3728d3404d61",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ST522.SALES has 3 observations and 5 variables.",
+    "NOTE: The data set ST522.ORDER_FACT has 4 observations and 2 variables.",
+    "NOTE: Table WORK.DIRECT_COMPENSATION created, with 3 rows and 6 columns."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

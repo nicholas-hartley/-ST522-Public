@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-12T15:10:01.987245Z",
+  "_captured_run_id": "r_491805a811054eae8a87343d570a9819",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table ST522.REWARDSM3Q2 created with 4 columns.",
+    "NOTE: 6 row(s) inserted into ST522.rewardsM3Q2."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

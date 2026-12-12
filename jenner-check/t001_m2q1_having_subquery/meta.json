@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_m2q1_having_subquery",
+  "source_file": "Module 2/Module2Lesson2Q1.sas",
+  "source_blob_sha": "a151ae9bc79cd363fb002d1123615b9affa5b95c",
+  "source_commit": "39e9a12c3ffbe50e2ebb34d7ae3e446c01ac2775",
+  "notes": "Customers whose average retail price beats the overall average (HAVING with scalar subquery); order_fact mocked with 8 inline rows."
+}

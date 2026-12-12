@@ -1,0 +1,9 @@
+                     Level I or II Purchasing Agents Who are older than ALL Purchasing Agent IIIs                      1
+                                                                                 15:09 Saturday, December 12, 2026
+
+                                              Employee
+                                                 Birth
+Employee_ID  Employee Job Title                   Date       Age
+----------------------------------------------------------------
+          1  Purchasing Agent I              01JAN1950        63
+          3  Purchasing Agent II             20JUN1960        52

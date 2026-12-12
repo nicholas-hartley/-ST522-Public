@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_m2q3_all_subquery",
+  "source_file": "Module 2/Module2Lesson2Q3.sas",
+  "source_blob_sha": "fad594237a1cb231ba4c06ff7b818c1b31b0037a",
+  "source_commit": "39e9a12c3ffbe50e2ebb34d7ae3e446c01ac2775",
+  "notes": "Purchasing Agents I/II older than ALL Agent IIIs (> ALL subquery with yrdif); staff mocked with 6 rows."
+}
