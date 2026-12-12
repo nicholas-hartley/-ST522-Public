@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-12T15:09:57.853404Z",
+  "_captured_run_id": "r_972aaf1f1b6c41859aa76b941632d251",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ST522.SALES has 4 observations and 4 variables.",
+    "NOTE: The data set ST522.ORDER_FACT has 8 observations and 4 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

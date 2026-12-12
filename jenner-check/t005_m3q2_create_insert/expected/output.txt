@@ -1,0 +1,10 @@
+                                                   The Jenner System             15:09 Saturday, December 12, 2026     1
+
+Purchased  Year  Level     Award
+-----------------------------------------------------------------------------
+   200.00  2012  Silver    25% Discount on one item over $25
+   300.00  2012  Gold      15% Discount on one order over $50
+   500.00  2012  Platinum  10% Discount on all 2012 Purchases
+   225.00  2013  Silver    25% Discount on one item over $50
+   350.00  2013  Gold      15% Discount on one order over $100
+   600.00  2013  Platinum  10% Discount on all 2013 Purchases

@@ -1,0 +1,98 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          libname ST522 ".";
+NOTE: Library ST522 assigned path=..
+4
+5          data ST522.sales;
+6            length First_Name Last_Name Country $ 12;
+7            input Employee_ID First_Name $ Last_Name $ Country $;
+8            datalines;
+13         ;
+14         run;
+
+NOTE: The data set ST522.SALES has 4 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+15         data ST522.order_fact;
+16           input Employee_ID Order_ID Order_Date date9. Total_Retail_Price;
+17           format Order_Date date9.;
+18           datalines;
+27         ;
+28         run;
+
+NOTE: The data set ST522.ORDER_FACT has 8 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+29
+30         /*Q5*/
+31
+32         *A;
+33
+34         proc sql;
+35         	title "2011 Sales Force Sales Statistics For Employees With $200.00 or More In Sales";
+36         	select Country,
+37         		First_Name,
+38         		Last_Name,
+39         		Value_Sold,
+40         		Orders,
+41         		Avg_Order
+42         	from (
+43         		select Country,
+44         			First_Name,
+45         			Last_Name,
+46         			sum(Total_Retail_Price) FORMAT=7.2 as Value_Sold,
+47         			count(distinct Order_ID) as Orders,
+48         			(calculated Value_Sold/ calculated Orders) FORMAT=7.2 as Avg_Order
+49         		from ST522.order_fact as of,
+50         			ST522.sales as s
+51         		where s.Employee_ID = of.Employee_ID and
+52         			year(Order_Date) = 2011
+53         		group by Country, First_Name, Last_Name
+54         	) as Combined
+55         	where Value_Sold ge 200
+56         	order by Country, Value_Sold desc, Orders desc;
+57         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+58
+59         *B;
+60
+61         proc sql;
+62         	title "2011 Sales Summary By Country";
+63         	select Country,
+64         		max(Value_Sold) FORMAT=7.2 as MaxVal,
+65         		max(Orders) FORMAT=4.2 as MaxOrd,
+66         		max(Avg_Order) FORMAT=7.2 as MaxAvg,
+67         		min(Avg_Order) FORMAT=7.2 as MinAvg
+68         	from (
+69         		select Country,
+70         			First_Name,
+71         			Last_Name,
+72         			sum(Total_Retail_Price) FORMAT=7.2 as Value_Sold,
+73         			count(distinct Order_ID) as Orders,
+74         			(calculated Value_Sold/ calculated Orders) FORMAT=7.2 as Avg_Order
+75         		from ST522.order_fact as of,
+76         			ST522.sales as s
+77         		where s.Employee_ID = of.Employee_ID and
+78         			year(Order_Date) = 2011
+79         		group by Country, First_Name, Last_Name
+80         	) as Combined
+81         	where Value_Sold ge 200
+82         	group by Country
+83         	order by Country;
+84         quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+

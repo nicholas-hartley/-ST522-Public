@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_m2q5_inline_view",
+  "source_file": "Module 2/Module2Lesson2Q5.sas",
+  "source_blob_sha": "31c5ef05415282a4ff02623ce0c33e3759d7f2ce",
+  "source_commit": "39e9a12c3ffbe50e2ebb34d7ae3e446c01ac2775",
+  "notes": "2011 sales force statistics via inline view and CALCULATED columns; sales and order_fact mocked."
+}

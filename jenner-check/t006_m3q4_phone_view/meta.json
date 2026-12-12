@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_m3q4_phone_view",
+  "source_file": "Module 3/M3L2Q4.sas",
+  "source_blob_sha": "f092972b1bc45e464349ab00ccf3e6b9855f0033",
+  "source_commit": "39e9a12c3ffbe50e2ebb34d7ae3e446c01ac2775",
+  "notes": "CREATE VIEW over a three-table join, then a query on the view; three small tables mocked."
+}

@@ -1,0 +1,13 @@
+                     2011 Sales Force Sales Statistics For Employees With $200.00 or More In Sales                     1
+                                                                                 15:09 Saturday, December 12, 2026
+
+Country       First_Name    Last_Name     Value_Sold    Orders  Avg_Order
+-------------------------------------------------------------------------
+AU            Ann           Lee               270.00         2     135.00
+US            Cy            Fox               540.00         2     270.00
+                                             2011 Sales Summary By Country       15:09 Saturday, December 12, 2026     2
+
+Country        MaxVal  MaxOrd   MaxAvg   MinAvg
+-----------------------------------------------
+AU             270.00    2.00   135.00   135.00
+US             540.00    2.00   270.00   270.00
